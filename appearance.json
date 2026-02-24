@@ -1,0 +1,15 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "AnuPpuccin",
+  "interfaceFontFamily": "JetBrains Mono",
+  "textFontFamily": "JetBrains Mono",
+  "monospaceFontFamily": "JetBrains Mono",
+  "showViewHeader": true,
+  "translucency": false,
+  "accentColor": "#91d7e3",
+  "enabledCssSnippets": [
+    "Colored Sidebar Items",
+    "global"
+  ],
+  "showRibbon": true
+}

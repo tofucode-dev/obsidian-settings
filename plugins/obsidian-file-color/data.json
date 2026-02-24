@@ -1,0 +1,67 @@
+{
+  "cascadeColors": false,
+  "colorBackground": false,
+  "palette": [
+    {
+      "id": "KU4hZyBuPbOswlKUGlqRd",
+      "name": "Rosewater",
+      "value": "#f5e0dc"
+    },
+    {
+      "id": "Hy2JDT-HqvzNEJ7BZlH5r",
+      "name": "Mauve",
+      "value": "#cba6f7"
+    },
+    {
+      "id": "-Gc1Lwd04JCumHaAzA48H",
+      "name": "Sapphire",
+      "value": "#74c7ec"
+    },
+    {
+      "id": "hI1PG4oamLTc6eXGgrrRH",
+      "name": "Blue",
+      "value": "#89b4fa"
+    },
+    {
+      "id": "-4o7WsAYj_ARNFM37aiVe",
+      "name": "Green",
+      "value": "#a6e3a1"
+    },
+    {
+      "id": "YmnHZfsem2egUIMcGd6TJ",
+      "name": "Yellow",
+      "value": "#f9e2af"
+    },
+    {
+      "id": "EX5kFeiJhBOMA8JxZn4Rp",
+      "name": "Peach",
+      "value": "#fab387"
+    },
+    {
+      "id": "o1pBlat-UttEvYU7D9nzk",
+      "name": "Red",
+      "value": "#f38ba8"
+    },
+    {
+      "id": "pVN5QkcWzZGQg3Dx2Q_nk",
+      "name": "Maroon",
+      "value": "#eba0ac"
+    },
+    {
+      "id": "e2sFomK8kbJf9a9Tn9bcS",
+      "name": "Lavender",
+      "value": "#b086fe"
+    },
+    {
+      "id": "aYAlolFwCstzL7E7xLdQu",
+      "name": "Pink",
+      "value": "#f5c2e7"
+    },
+    {
+      "id": "4J3eVfyjnm9aZZhqPGJHE",
+      "name": "Flamingo",
+      "value": "#f2cdcd"
+    }
+  ],
+  "fileColors": []
+}

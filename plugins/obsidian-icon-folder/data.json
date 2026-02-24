@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "twemoji",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiBrain",
+      "LiImages",
+      "LiTextSearch",
+      "LiInbox",
+      "LiCalendarDays"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "01 - Areas": "LiBrain",
+  "02 - Projects": "LiLightbulb",
+  "03 - Resources": "LiCastle",
+  "98 - Archives": "LiAlbum",
+  "99 - Templates": "LiBookTemplate",
+  "04 - Daily": "LiCalendarDays",
+  "97 - Inbox": "LiInbox",
+  "00 - Index": "LiTextSearch",
+  "100 - Assets": "LiImages",
+  "01 - Areas/JavaScript/01 - Core/02 - Anatomia Danych/01 - Typy Proste/Canvas/01 - Introduction.canvas": "LiBrain",
+  "01 - Areas/JavaScript/01 - Core/02 - Anatomia Danych/01 - Typy Proste/Canvas/02 - Typy proste.canvas": "LiBrain",
+  "01 - Areas/JavaScript/01 - Core/02 - Anatomia Danych/01 - Typy Proste/Canvas/03 - Pułapki w fundamentach języka.canvas": "LiBrain",
+  "01 - Areas/JavaScript/01 - Core/02 - Anatomia Danych/03 - Struktury Danych/Canvas/01 - Map i Set.canvas": "LiBrain"
+}
